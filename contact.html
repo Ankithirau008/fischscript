@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Contact Support - Fisch Script | Help & Inquiries</title>
+    <meta name="description" content="Need help with Fisch Script? Contact our support team for inquiries about Roblox scripts, bug reports, or suggestions. Связаться с поддержкой.">
+    <meta name="keywords" content="contact fisch script, fisch script support, roblox script help, контакты fisch script, поддержка, help desk">
+    <meta name="author" content="Fisch Script Team">
+
+    <link rel="canonical" href="https://fischscript.pages.dev/contact" />
+    <!-- OPEN GRAPH -->
+    <meta property="og:title" content="Contact Fisch Script Team">
+    <meta property="og:description" content="Get support for the best Roblox Fisch auto-farm script. We are here to help.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fischscript.pages.dev/contact">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="./assets/images/favicon/site.webmanifest">
+
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "Fisch Script Contact",
+      "description": "Contact page for Fisch Script support and general inquiries.",
+      "url": "https://fischscript.pages.dev/contact",
+      "mainEntity": {
+        "@type": "Organization",
+        "name": "Fisch Script",
+        "email": "support@fischscript.com",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "support@fischscript.com",
+          "contactType": "customer support",
+          "areaServed": "Global",
+          "availableLanguage": ["English", "Russian"]
+        }
+      }
+    }
+    </script>
+
+    <style>
+        /* Show mobile language selector and hide desktop one by default */
+        .mobile-lang {
+            display: block; /* Or your preferred display type */
+        }
+        .language-selector {
+            display: none;
+        }
+
+        /* On desktop screens (e.g., 768px and wider), reverse the visibility */
+        @media (min-width: 768px) {
+            .mobile-lang {
+                display: none;
+            }
+            .language-selector {
+                display: flex; /* Or your preferred display type */
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="50" height="50" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+                    <defs>
+                        <linearGradient id="fishGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#00ff66;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#00b34a;stop-opacity:1" />
+                        </linearGradient>
+                        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                            <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+                            <feMerge>
+                                <feMergeNode in="coloredBlur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                        </filter>
+                    </defs>
+                    <!-- Fish body -->
+                    <ellipse cx="25" cy="25" rx="14" ry="10" fill="url(#fishGradient)" filter="url(#glow)"/>
+                    <!-- Fish head -->
+                    <circle cx="36" cy="25" r="7" fill="url(#fishGradient)" filter="url(#glow)"/>
+                    <!-- Fish mouth -->
+                    <circle cx="42" cy="25" r="2" fill="#00ff66"/>
+                    <!-- Fish eye -->
+                    <circle cx="38" cy="22" r="1.5" fill="#ffffff"/>
+                    <!-- Fish fin top -->
+                    <path d="M28 16 Q32 10 35 16" stroke="#00b34a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                    <!-- Fish fin bottom -->
+                    <path d="M28 34 Q32 40 35 34" stroke="#00b34a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                    <!-- Fish tail -->
+                    <path d="M12 22 L5 15 L8 25 L5 35 Z" fill="#00ff66" opacity="0.9" filter="url(#glow)"/>
+                    <!-- Water waves -->
+                    <path d="M10 40 Q15 38 20 40 T30 40" stroke="#00b34a" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/>
+                    <path d="M8 45 Q13 43 18 45 T28 45" stroke="#00ff66" stroke-width="0.8" fill="none" stroke-linecap="round" opacity="0.5"/>
+                </svg>
+                <span class="logo-text">Fisch Script</span>
+            </div>
+            <button id="menu-toggle" class="menu-toggle" title="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links">
+                <a href="#home" class="nav-link" data-i18n="home">Home</a>
+                <a href="#about" class="nav-link" data-i18n="about">About</a>
+                <a href="#features" class="nav-link" data-i18n="features">Features</a>
+                <a href="#scripts" class="nav-link" data-i18n="scripts">Scripts</a>
+                <a href="#how-to-run" class="nav-link" data-i18n="how_to">How-To</a>
+                <a href="#contact" class="nav-link" data-i18n="contact">Contact</a>
+                <!-- Mobile language selector (appears inside mobile menu) -->
+                <div class="mobile-lang" aria-hidden="true">
+                    <label for="mobile-lang-select" class="sr-only">Language</label>
+                    <select id="mobile-lang-select" aria-label="Select language">
+                        <option value="en">EN</option>
+                        <option value="ru">RU</option>
+                    </select>
+                </div>
+            </div>
+            <div class="controls">
+                <button id="theme-toggle" class="theme-btn" title="Toggle Dark Mode">🌙</button>
+                <div class="language-selector">
+                    <button id="lang-en" class="lang-btn active">EN</button>
+                    <button id="lang-ru" class="lang-btn">RU</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="contact">
+        <h2 data-i18n="contact_title" style="color: #00B34A;">Contact Us</h2>
+        <div class="contact-details">
+            <p data-i18n="contact_desc">For any questions, feedback, or support requests, please email us directly. We will do our best to respond as soon as possible.</p>
+            <p class="contact-email" data-i18n="contact_email_label">You can reach us at: 
+                <a href="mailto:support@fischscript.com">support@fischscript.com</a></p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <!-- <div class="footer-content">
+            <div class="footer-section">
+                <h4>🏠 <span data-i18n="footer_quick_links">Quick Links</span></h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#scripts">Scripts</a></li>
+                    <li><a href="#how-to-run">How-To Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>📚 <span data-i18n="footer_resources">Resources</span></h4>
+                <ul>
+                    <li><a href="#" target="_blank">Documentation</a></li>
+                    <li><a href="#" target="_blank">Community</a></li>
+                    <li><a href="#" target="_blank">Support</a></li>
+                    <li><a href="#" target="_blank">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>⚖️ <span data-i18n="footer_legal">Legal</span></h4>
+                <ul>
+                    <li><a href="privacy-policy">Privacy Policy</a></li>
+                    <li><a href="terms">Terms of Service</a></li>
+                    <li><a href="disclaimer">Disclaimer</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>🌐 <span data-i18n="footer_social">Follow Us</span></h4>
+                <ul>
+                    <li><a href="https://facebook.com/TheFisch" target="_blank">Facebook</a></li>
+                    <li><a href="https://youtube.com/@TheFischScript" target="_blank">YouTube</a></li>
+                    <li><a href="https://reddit.com/r/TheFischScript" target="_blank">Reddit</a></li>
+                    <li><a href="https://medium.com/@thefischscript" target="_blank">Medium</a></li>
+                </ul>
+            </div>
+        </div> -->
+
+        <div class="footer-social-icons">
+            <h3 data-i18n="footer_connect" >Connect With Us</h3>
+            <div class="social-icons">
+                <a href="https://facebook.com/TheFisch" class="social-icon facebook" target="_blank" title="Facebook">
+                    <span>f</span>
+                </a>
+                <a href="#" class="social-icon discord" target="_blank" title="Discord">
+                    <span>🎮</span>
+                </a>
+                <a href="https://pinterest.com/thefischscript" class="social-icon pinterest" target="_blank" title="Pinterest">
+                    <span>P</span>
+                </a>
+                <a href="https://reddit.com/r/TheFischScript" class="social-icon reddit" target="_blank" title="Reddit">
+                    <span>r</span>
+                </a>
+                <a href="https://youtube.com/@TheFischScript" class="social-icon youtube" target="_blank" title="YouTube">
+                    <span>▶</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-links">
+                <a href="index" data-i18n="home">Home</a> | 
+                <a href="about" data-i18n="about">About Us</a> | 
+                <a href="contact" data-i18n="contact">Contact Us</a> | 
+                <a href="disclaimer" data-i18n="disclaimer">Disclaimer</a> | 
+                <a href="privacy-policy" data-i18n="privacy">Privacy Policy</a>
+            </div>
+            <p data-i18n="footer_text">&copy; 2025 - <strong>Fisch Script</strong>, All right reserved.</p>
+            <div class="dmca-badge">
+                <img src="./assets/images/dmca_protected_sml_120m.png" alt="DMCA Protection">
+            </div>
+        </div>
+    </footer>
+
+<script src="./assets/js/translations.js"></script>
+<script src="./assets/js/script.js"></script>
+</body>
+</html>

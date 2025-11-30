@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>About Us - Fisch Script | Roblox Scripting Community & Guides</title>
+    <meta name="description" content="Learn about Fisch Script. We are a community dedicated to providing the best Roblox Fisch scripts, auto-farm guides, and safety tips for players.">
+    <meta name="keywords" content="About Fisch Script, Roblox script team, Fisch developers, contact fisch script, о нас fisch script, команда роблокс скрипт">
+    <meta name="author" content="Fisch Script Team">
+
+    <link rel="canonical" href="https://fischscript.pages.dev/about" />
+    <!-- OPEN GRAPH -->
+    <meta property="og:title" content="About Fisch Script - Our Mission & Safety">
+    <meta property="og:description" content="We provide the safest tools and guides for Roblox Fisch. Meet the community and learn about our mission.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fischscript.pages.dev/about">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="./assets/images/favicon/site.webmanifest">
+
+    <link rel="stylesheet" href="./assets/css/styles.css">
+        <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "AboutPage",
+          "name": "About Fisch Script",
+          "description": "Information about the Fisch Script team, mission, and community resources.",
+          "url": "https://fischscript.pages.dev/about"
+        },
+        {
+          "@type": "Organization",
+          "name": "Fisch Script",
+          "url": "https://fischscript.pages.dev/about",
+          "logo": "https://fischscript.pages.dev/assets/images/favicon/favicon-32x32.png",
+          "email": "hello@owwascholarship.com",
+          "sameAs": [
+            "https://facebook.com/TheFisch",
+            "https://youtube.com/@TheFischScript",
+            "https://reddit.com/r/TheFischScript"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "email": "hello@owwascholarship.com",
+            "contactType": "customer support",
+            "availableLanguage": ["English", "Russian"]
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [{
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fischscript.pages.dev/"
+          },{
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About Us",
+            "item": "https://fischscript.pages.dev/about"
+          }]
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        /* Show mobile language selector and hide desktop one by default */
+        .mobile-lang {
+            display: block; /* Or your preferred display type */
+        }
+        .language-selector {
+            display: none;
+        }
+
+        /* On desktop screens (e.g., 768px and wider), reverse the visibility */
+        @media (min-width: 768px) {
+            .mobile-lang {
+                display: none;
+            }
+            .language-selector {
+                display: flex; /* Or your preferred display type */
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="50" height="50" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+                    <defs>
+                        <linearGradient id="fishGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#00ff66;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#00b34a;stop-opacity:1" />
+                        </linearGradient>
+                        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                            <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+                            <feMerge>
+                                <feMergeNode in="coloredBlur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                        </filter>
+                    </defs>
+                    <!-- Fish body -->
+                    <ellipse cx="25" cy="25" rx="14" ry="10" fill="url(#fishGradient)" filter="url(#glow)"/>
+                    <!-- Fish head -->
+                    <circle cx="36" cy="25" r="7" fill="url(#fishGradient)" filter="url(#glow)"/>
+                    <!-- Fish mouth -->
+                    <circle cx="42" cy="25" r="2" fill="#00ff66"/>
+                    <!-- Fish eye -->
+                    <circle cx="38" cy="22" r="1.5" fill="#ffffff"/>
+                    <!-- Fish fin top -->
+                    <path d="M28 16 Q32 10 35 16" stroke="#00b34a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                    <!-- Fish fin bottom -->
+                    <path d="M28 34 Q32 40 35 34" stroke="#00b34a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                    <!-- Fish tail -->
+                    <path d="M12 22 L5 15 L8 25 L5 35 Z" fill="#00ff66" opacity="0.9" filter="url(#glow)"/>
+                    <!-- Water waves -->
+                    <path d="M10 40 Q15 38 20 40 T30 40" stroke="#00b34a" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.7"/>
+                    <path d="M8 45 Q13 43 18 45 T28 45" stroke="#00ff66" stroke-width="0.8" fill="none" stroke-linecap="round" opacity="0.5"/>
+                </svg>
+                <span class="logo-text">Fisch Script</span>
+            </div>
+            <button id="menu-toggle" class="menu-toggle" title="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links">
+                <a href="#home" class="nav-link" data-i18n="home">Home</a>
+                <a href="#about" class="nav-link" data-i18n="about">About</a>
+                <a href="#features" class="nav-link" data-i18n="features">Features</a>
+                <a href="#scripts" class="nav-link" data-i18n="scripts">Scripts</a>
+                <a href="#how-to-run" class="nav-link" data-i18n="how_to">How-To</a>
+                <a href="#contact" class="nav-link" data-i18n="contact">Contact</a>
+                <!-- Mobile language selector (appears inside mobile menu) -->
+                <div class="mobile-lang" aria-hidden="true">
+                    <label for="mobile-lang-select" class="sr-only">Language</label>
+                    <select id="mobile-lang-select" aria-label="Select language">
+                        <option value="en">EN</option>
+                        <option value="ru">RU</option>
+                    </select>
+                </div>
+            </div>
+            <div class="controls">
+                <button id="theme-toggle" class="theme-btn" title="Toggle Dark Mode">🌙</button>
+                <div class="language-selector">
+                    <button id="lang-en" class="lang-btn active">EN</button>
+                    <button id="lang-ru" class="lang-btn">RU</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="about">
+        <h2 data-i18n="about_title">About Us</h2>
+        <div class="about-content">
+            <p data-i18n="about_desc1">At Fisch Script, we focus on helping Roblox players learn more about the tools, community resources, and information available around the Fisch game. Our goal is to provide clear, user-friendly guidance so players can better understand how different systems work and enjoy a smoother gaming experience. Whether you're new to Roblox or already familiar with Fisch, we're here to support your journey with helpful tips and educational content.</p>
+            <!-- <p data-i18n="about_desc2">Players can use the Fisch script to automatically progress any feature of the game in significantly less time. Thus, players using it get an edge over others and, hence, an unfair advantage.</p>
+            <p data-i18n="about_desc3">Fisch has been around for a couple of months, and the game has gained recognition among players. Players of games like Blox Fruits really enjoy it. Over 950 million players have played it in a short time, and all credits go to its Development Team.</p>
+            <p class="warning-text" data-i18n="about_warning">⚠️ Use the Fisch Script responsibly, as it might lead to a temporary Roblox account ban if detected by the game developers.</p> -->
+        </div>
+        <h3 data-i18n="about_sub_title_1">Our Mission</h3>
+        <div class="about-content">
+            <p data-i18n="about_desc2">Our mission is to build a knowledgeable community of Roblox players by offering reliable information and resources related to the Fisch game. We aim to make the overall gaming experience more enjoyable by sharing insights, updates, and guidance that help players explore the game more confidently and responsibly.</p>
+        </div>
+        <h3 data-i18n="about_sub_title_2" style="margin-top: 20px;">Why Choose Fisch Script?</h3>
+        <div class="about-content" style="margin-top: 20px;">
+            <h4 data-i18n="about_sub_heading_1">Cross-Platform Information</h4>
+            <p data-i18n="about_desc3">We provide guides and resources that work for players on Windows, Mac, and Linux, ensuring everyone can access helpful information regardless of their setup.</p>
+            <h4 data-i18n="about_sub_heading_2">Beginner-Friendly</h4>
+            <p data-i18n="about_desc4s">All our content is written in a simple, easy-to-follow style, making it accessible even for those who are new to Roblox or Fisch.</p>
+            <h4 data-i18n="about_sub_heading_3">Regular Updates</h4>
+            <p data-i18n="about_desc5s">We continuously update our guides to stay aligned with the latest Fisch and Roblox changes, so players always have access to accurate and current information.</p>
+            <h4 data-i18n="about_sub_heading_3">Safety-Focused</h4>
+            <p data-i18n="about_desc6s">Your safety comes first. We emphasize responsible gameplay and provide awareness about risks related to third-party tools so players can make informed decisions and keep their accounts and devices protected.</p>
+        </div>
+        <h3 data-i18n="about_sub_title_3">Our Community</h3>
+        <div class="about-content">
+            <p data-i18n="about_desc7">Fisch Script is more than just a place for information it's a growing community of players, fans, and hobbyists who enjoy discussing game updates, sharing strategies, and learning from one another. We welcome feedback and ideas to improve our content and better support the Fisch community.</p>
+        </div>
+        <h3 data-i18n="about_sub_title_4">Contact Us</h3>
+        <div class="about-content">
+            <p data-i18n="about_desc8">For inquires and suggestions, please send us email.</p>
+            <p><span data-i18n="about_desc9">Contact Via Email </span>– hello@owwascholarship.com</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <!-- <div class="footer-content">
+            <div class="footer-section">
+                <h4>🏠 <span data-i18n="footer_quick_links">Quick Links</span></h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#scripts">Scripts</a></li>
+                    <li><a href="#how-to-run">How-To Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>📚 <span data-i18n="footer_resources">Resources</span></h4>
+                <ul>
+                    <li><a href="#" target="_blank">Documentation</a></li>
+                    <li><a href="#" target="_blank">Community</a></li>
+                    <li><a href="#" target="_blank">Support</a></li>
+                    <li><a href="#" target="_blank">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>⚖️ <span data-i18n="footer_legal">Legal</span></h4>
+                <ul>
+                    <li><a href="privacy-policy">Privacy Policy</a></li>
+                    <li><a href="terms">Terms of Service</a></li>
+                    <li><a href="disclaimer">Disclaimer</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>🌐 <span data-i18n="footer_social">Follow Us</span></h4>
+                <ul>
+                    <li><a href="https://facebook.com/TheFisch" target="_blank">Facebook</a></li>
+                    <li><a href="https://youtube.com/@TheFischScript" target="_blank">YouTube</a></li>
+                    <li><a href="https://reddit.com/r/TheFischScript" target="_blank">Reddit</a></li>
+                    <li><a href="https://medium.com/@thefischscript" target="_blank">Medium</a></li>
+                </ul>
+            </div>
+        </div> -->
+
+        <div class="footer-social-icons">
+            <h3 data-i18n="footer_connect" >Connect With Us</h3>
+            <div class="social-icons">
+                <a href="https://facebook.com/TheFisch" class="social-icon facebook" target="_blank" title="Facebook">
+                    <span>f</span>
+                </a>
+                <a href="#" class="social-icon discord" target="_blank" title="Discord">
+                    <span>🎮</span>
+                </a>
+                <a href="https://pinterest.com/thefischscript" class="social-icon pinterest" target="_blank" title="Pinterest">
+                    <span>P</span>
+                </a>
+                <a href="https://reddit.com/r/TheFischScript" class="social-icon reddit" target="_blank" title="Reddit">
+                    <span>r</span>
+                </a>
+                <a href="https://youtube.com/@TheFischScript" class="social-icon youtube" target="_blank" title="YouTube">
+                    <span>▶</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-links">
+                <a href="index" data-i18n="home">Home</a> | 
+                <a href="about" data-i18n="about">About Us</a> | 
+                <a href="contact" data-i18n="contact">Contact Us</a> | 
+                <a href="disclaimer" data-i18n="disclaimer">Disclaimer</a> | 
+                <a href="privacy-policy" data-i18n="privacy">Privacy Policy</a>
+            </div>
+            <p data-i18n="footer_text">&copy; 2025 - <strong>Fisch Script</strong>, All right reserved.</p>
+            <div class="dmca-badge">
+                <img src="./assets/images/dmca_protected_sml_120m.png" alt="DMCA Protection">
+            </div>
+        </div>
+    </footer>
+
+<script src="./assets/js/translations.js"></script>
+<script src="./assets/js/script.js"></script>
+</body>
+</html>
